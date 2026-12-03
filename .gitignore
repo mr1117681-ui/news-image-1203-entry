@@ -1,0 +1,6 @@
+node_modules/
+out/
+output/
+*.png
+!entry.png
+.DS_Store
